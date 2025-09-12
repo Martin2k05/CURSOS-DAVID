@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="nav">
+        <div class="container">
+            <div class="logo">
+                <img class="logoSena" src="/frontend/img/sena-logo.png" alt="logo">
+            <div class="barra"></div>
+            <h1>Betowa</h1>
+            </div>
+            <div class="nave">
+                <ul>
+                    <li><a href="#" class="active">Inicio</a></li>
+                    <li><a href="#">Pruebas</a></li>
+                    <li><a href="#">Certificados</a></li>
+                    <li><a href="#">Ayuda y Soporte</a></li>
+                </ul>
+                <div class="login">
+                    <a href="#loginModal" class="botonSena">INICIO</a>
+                    <a href="#registerModal" class="botonSena">REGISTRO</a>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="hub">
+        <div class="india">
+            <img src="/frontend/img/india.png" alt="india">
+            <div class="textos">
+                <div class="texto">¿Que te gustaria</div>
+                <div class="texto2">aprender?</div>
+                <div class="busqueloahi">
+                    <div class="busqueda">
+                        <span class="icono">
+                            <i class="fas fa-lightbulb"></i>
+                        </span>
+                        <input type="text" placeholder="Analisis y Desarollo de Software">
+                    </div>
+                    <div class="espacio"></div>
+                    <div class="ciudades">
+                        <span class="icono">📍</span>
+                        <select>
+                            <option value="">Ubicacion</option>
+                            <option value="bogota">Bogota</option>
+                            <option value="medellin">Medellin</option>
+                            <option value="cali">Cali</option>
+                            </select>
+                    </div>
+                    <button class="botonBusqueda">
+                        <i class="fas fa-lightbulb"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+        
+        <div class="tarjetas">
+            <div class="curso">
+                <img src="/frontend/img/Unofficial_JavaScript_logo_2.svg.png" alt="Curso JavaScript">
+            <div class="card-content">
+                <h3>Curso de JavaScript</h3>
+                <p>Aprende desde cero a programar con JavaScript, el lenguaje más usado en el desarrollo web.</p>
+                <a href="#modalJs" class="btn-curso">Ver Curso</a>
+            </div>
+            </div>
+
+            <div class="curso">
+                <img src="/frontend/img/pythoned.png" alt="Curso Python">
+            <div class="card-content">
+                <h3>Curso de Python</h3>
+                <p>Domina Python para análisis de datos, inteligencia artificial y desarrollo backend.</p>
+                <a href="#modalPy" class="btn-curso">Ver Curso</a>
+            </div>
+            </div>
+
+            <div class="curso">
+                <img src="/frontend/img/html_css.png" alt="Curso Frontend">
+            <div class="card-content">
+                <h3>Curso de HTML & CSS</h3>
+                <p>Crea páginas web modernas y responsivas con HTML5 y CSS3 de forma profesional.</p>
+                <a href="#modalFrontend" class="btn-curso">Ver Curso</a>
+            </div>
+            </div>
+        </div>
+
+<!-- MODALES DE CURSOS -->
+<div id="modalJs" class="modal">
+    <div class="ventana-contenido">
+        <a href="#" class="close">&times;</a>
+        <h2>Curso de JavaScript</h2>
+        <p>
+            Este curso cubre desde los fundamentos de JavaScript hasta conceptos avanzados 
+            como asincronía, DOM y APIs. Ideal para frontenders.
+        </p>
+    </div>
+</div>
+
+<div id="modalPy" class="modal">
+    <div class="ventana-contenido">
+        <a href="#" class="close">&times;</a>
+        <h2>Curso de Python</h2>
+        <p>
+            Aprende Python desde cero, enfocado en ciencia de datos, 
+            inteligencia artificial y desarrollo backend.
+        </p>
+    </div>
+</div>
+
+<div id="modalFrontend" class="modal">
+    <div class="ventana-contenido">
+        <a href="#" class="close">&times;</a>
+        <h2>Curso de HTML & CSS</h2>
+        <p>
+            Curso práctico para diseñar y maquetar páginas web modernas, 
+            usando HTML5 semántico y CSS3 con responsive design.
+        </p>
+    </div>
+</div>
+    </div>
+
+    <footer class="footer"> <!-- Incluye datos de contacto (teléfonos) y aviso de derechos reservados.  -->
+        <div class="footer-content">
+            <h3>Sena Virtual</h3>
+            <p>Contacto: Bogota: +(57) 60173660 60 / Resto del pais: 018000910270</p>
+            <p>© 2025 - Todos los derechos reservados</p>
+            <img src="/frontend/img/footer-copy.png" alt="Imagen">
+        </div>
+    </footer>
+
+    <div id="loginModal" class="modal">
+        <div class="ventana-contenido">
+            <a href="#" class="close">&times;</a>
+            <div class="pestañas">
+                <a href="#loginModal" class="active-tab">Iniciar sesión</a>
+                <a href="#registerModal">Registrarse</a>
+            </div>
+            <form>
+                <select required>
+                    <option value="">Seleccione su tipo de documento</option>
+                    <option value="cc">Cédula de Ciudadanía</option>
+                    <option value="ce">Cédula de Extranjería</option>
+                </select>
+                <input type="text" placeholder="Número de documento *" required>
+                <input type="password" placeholder="Contraseña *" required>
+                <button type="submit">Iniciar sesión</button>
+            </form>
+        </div>
+    </div>
+
+    <div id="registerModal" class="modal">
+        <div class="ventana-contenido">
+            <a href="#" class="close">&times;</a>
+            <div class="pestañas">
+                <a href="#loginModal">Iniciar sesión</a>
+                <a href="#registerModal" class="active-tab">Registrarse</a>
+            </div>
+            <form>
+                <input type="text" placeholder="Nombre completo *" required>
+                <input type="email" placeholder="Correo *" required>
+                <input type="password" placeholder="Contraseña *" required>
+                <input type="password" placeholder="Confirma Contraseña *" required>
+                <label class="terminos">
+                <input type="checkbox" name="terminos" required>
+                Acepto los terminos y condiciones
+                </label>
+                <button type="submit">Crear cuenta</button>
+            </form>
+        </div>
+    </div>
+</body>
+</html>
